@@ -1,7 +1,5 @@
 import axios from "axios";
 
-const API = axios.create({
-    baseURL: "http://localhost:5000/api/tasks"
+export default axios.create({
+    baseURL: "https://task-tracker-mern-xvus.onrender.com/api/tasks"
 });
-
-export default API;
